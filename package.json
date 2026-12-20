@@ -1,0 +1,18 @@
+{
+  "name": "hadar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "حضر - إثبات زيارة فني خدمات العمارة: تسجيل حضور بصورة وشاهد من السكان، والصرف بيتعلق بالإثبات",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.15",
+    "express": "^5.1.0"
+  }
+}
